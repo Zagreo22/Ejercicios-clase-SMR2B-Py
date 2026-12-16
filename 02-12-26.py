@@ -1,4 +1,4 @@
-num_people = int(input("¿Cuantas peronas? "))
+num_people = int(input("¿Cuantas personas? "))
 people = []
 for x in range(num_people):
     person = int(input(f"Persona {x+1}:\n\tEdad: "))
